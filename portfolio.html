@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio | Constructive Sites</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet" />
+  <style>
+    /* Grid Fix */
+    .portfolio-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+      padding: 20px;
+    }
+
+    .project-card {
+      position: relative;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    .project-card img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .project-overlay {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      background: rgba(0,0,0,0.6);
+      color: #fff;
+      padding: 15px;
+      text-align: center;
+    }
+
+    /* Testimonials */
+    .testimonials {
+      padding: 40px 20px;
+      background: #f9f9f9;
+      text-align: center;
+    }
+
+    .testimonial-card {
+      max-width: 600px;
+      margin: 20px auto;
+      padding: 20px;
+      background: #fff;
+      border-radius: 10px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+      font-style: italic;
+    }
+
+    .testimonial-card span {
+      display: block;
+      margin-top: 10px;
+      font-weight: bold;
+      color: #333;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="nav-logo">🔧 Constructive Sites</div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="portfolio.html" class="active">Portfolio</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Portfolio Header -->
+  <header class="portfolio-header">
+    <h1>Recent Projects</h1>
+    <p>Each site is custom-coded to reflect the brand, goals, and professionalism of our clients. Here's a look at what we've built for construction and home service businesses across Gauteng.</p>
+  </header>
+
+  <!-- Portfolio Grid -->
+  <section class="portfolio-grid">
+    <div class="project-card">
+      <img src="pics/Frame 1.png" alt="Mula Construction Website" />
+      <div class="project-overlay">
+        <h3>Mula Construction</h3>
+        <p>5-page site with gallery, contact form, and Google Maps integration.</p>
+      </div>
+    </div>
+    <div class="project-card">
+      <img src="pics/Frame 2.png" alt="Tshwane Tiling Pros Website" />
+      <div class="project-overlay">
+        <h3>Tshwane Tiling Pros</h3>
+        <p>Clean layout with service list, WhatsApp button, and mobile optimization.</p>
+      </div>
+    </div>
+    <div class="project-card">
+      <img src="pics/Frame 5.png" alt="HomeFix Gauteng Website" />
+      <div class="project-overlay">
+        <h3>HomeFix Gauteng</h3>
+        <p>Blog, quote request form, and branded color palette for a professional look.</p>
+      </div>
+    </div>
+    <div class="project-card">
+      <img src="pics/Frame 6.png" alt="BuildRight SA Redesign" />
+      <div class="project-overlay">
+        <h3>BuildRight SA (Redesign)</h3>
+        <p>Before/after transformation with improved layout, SEO, and contact flow.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+<section class="testimonials">
+  <h2>Client Feedback</h2>
+  <div class="testimonial-grid">
+    <div class="testimonial-card">
+      <p>“The website looks amazing! Everything works perfectly and our clients love it.”</p>
+      <span>— Thabo</span>
+    </div>
+    <div class="testimonial-card">
+      <p>“Murendeni helped us create a professional site that really reflects our business.”</p>
+      <span>— Lerato</span>
+    </div>
+    <div class="testimonial-card">
+      <p>“Fast, responsive, and exactly what we needed to attract more customers.”</p>
+      <span>— Sipho</span>
+    </div>
+    <div class="testimonial-card">
+      <p>“We couldn’t be happier! The design and functionality are top-notch.”</p>
+      <span>— Nomsa</span>
+    </div>
+  </div>
+</section>
+
+
+  <!-- Call to Action -->
+  <section class="cta-section">
+    <h2>Want Your Business Featured Here?</h2>
+    <p>Let’s build a site that earns trust and drives results. Schedule your free consultation today.</p>
+    <a href="contact.html" class="cta-button">Get Started</a>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Constructive Sites. Built by Murendeni Nemutandani.</p>
+    <ul class="footer-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="portfolio.html">Portfolio</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </footer>
+
+</body>
+</html>
